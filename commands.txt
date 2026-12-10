@@ -1,0 +1,16 @@
+git clone https://github.com/avazbaevaina-glitch/vending_machine.git
+git checkout home_work_25
+git add .
+git commit -m "Add PaymentAcceptor interface for abstract payment handling"
+git add .
+git commit -m "Implement PaymentAcceptor interface in CoinAcceptor"
+git add .
+git commit -m "Add CardAcceptor class with card number and OTP verification"
+git add .
+git commit -m "Refactor AppRunner to use PaymentAcceptor interface and support top-up"
+git add commands.txt
+git commit -m "Add commands.txt with git command history"
+git push origin home_work_25
+git checkout master
+git merge home_work_25
+git push origin master
